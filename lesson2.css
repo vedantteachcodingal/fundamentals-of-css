@@ -1,0 +1,36 @@
+/* activity 1 */
+/* body {
+    background-color: yellow;
+    background-image: url(ball-pic.png);
+    background-repeat: no-repeat;
+} */
+
+/* activity 2 */
+/* body {
+    background: linear-gradient(white, pink); */
+/* } */
+
+/* activity 3 */
+@keyframes my-first-animation {
+    0% {
+        background-color: red;
+    }
+    25% {
+        background-color: yellow;
+    }
+    50% {
+        background-color: blue;
+    }
+    100% {
+        background-color: green;
+    }
+    
+}
+
+div {
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    animation-name: my-first-animation;
+    animation-duration: 20s;
+}

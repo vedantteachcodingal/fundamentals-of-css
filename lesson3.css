@@ -1,0 +1,46 @@
+p {
+    font-size: 30px;
+}
+
+div {
+    width: 300px;
+    height: 100px;
+    background-color: yellow;
+    border: 1px solid black;
+}
+
+.rotated {
+    transform: rotateX(180deg);
+}
+
+h1 {
+    text-decoration: overline;
+    text-transform: capitalize;
+}
+
+h2 {
+    text-decoration: line-through;
+    text-transform: uppercase;
+}
+
+h3 {
+    text-decoration: underline;
+    text-transform: lowercase;
+}
+
+h4 {
+    text-decoration: underline overline;
+    text-transform: none;
+}
+
+span {
+    text-shadow: 6px 4px 4px grey; /* horizontal-offset vertical-offset fade colour  */
+}
+
+h5 {
+    box-shadow: 1px 4px grey; /* h-offset v-offset color */
+}
+
+h6 {
+    text-indent: 16px;
+}

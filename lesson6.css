@@ -1,0 +1,28 @@
+div {
+    border: 3px solid lightblue;
+    padding: 10px;
+}
+
+.sticky {
+    position: sticky;
+    top: 0;
+}
+
+.fixed {
+    position: fixed;
+}
+
+.relative {
+    position: relative;
+    left: 30px;
+}
+
+.absolute {
+    position: absolute;
+    bottom: 0;
+}
+
+.opacity {
+    background-color: orange;
+    opacity: 0.6;
+}

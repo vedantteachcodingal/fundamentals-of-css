@@ -1,0 +1,34 @@
+body {
+    background-color: black;
+    color: white;
+}
+
+h1 {
+    color: lightblue;
+
+}
+
+ul li::before {
+    content: "🚀 ";
+}
+
+ul > li {
+    color: gold;
+}
+
+p::first-letter {
+    color: pink;
+}
+
+a {
+    text-decoration: none;
+    color: yellow;
+}
+
+a:hover {
+    color: orange;
+}
+
+a::after {
+    content: " 🌌";
+}

@@ -1,0 +1,23 @@
+* {
+    font-family: monospace;
+}
+
+h3 {
+    color: blue;
+}
+
+h4 {
+    color: olive;
+}
+
+.my-first-class {
+    color: darkorange
+}
+
+#my-first-id {
+    color: mediumpurple;
+}
+
+h6, p {
+    color: maroon;
+}
